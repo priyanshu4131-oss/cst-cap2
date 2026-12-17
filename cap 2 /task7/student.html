@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>University Student Record Management</title>
+</head>
+<body>
+
+    <h2>University Student Record Management System</h2>
+    <p>Open the browser console to see the results.</p>
+
+    <script>
+
+        // Array of five student objects
+        let students = [
+            {id: 1, name: "Rahul", marks: 78, attendance: 90},
+            {id: 2, name: "Anjali", marks: 85, attendance: 85},
+            {id: 3, name: "Vijay", marks: 90, attendance: 95},
+            {id: 4, name: "Meena", marks: 65, attendance: 80},
+            {id: 5, name: "Karan", marks: 45, attendance: 70}
+        ];
+
+        // 1. Display all student records
+        console.log("All Student Records:");
+        console.log(students);
+
+        // 2. Find student whose ID is 3
+        let student = students.find(s => s.id === 3);
+        console.log("Student with ID 3:");
+        console.log(student);
+
+        // 3. Create an array containing student names
+        let names = students.map(s => s.name);
+        console.log("Student Names:");
+        console.log(names);
+
+        // 4. Students who scored 60 or more marks
+        let passed = students.filter(s => s.marks >= 60);
+        console.log("Students scoring 60 or more:");
+        console.log(passed);
+
+        // 5. Display each student's name and marks
+        console.log("Student Name and Marks:");
+        students.forEach(s => {
+            console.log(s.name + " - " + s.marks);
+        });
+
+        // 6. Calculate total marks
+        let total = students.reduce(
+            (sum, s) => sum + s.marks, 0
+        );
+        console.log("Total Marks:");
+        console.log(total);
+
+        // 7. Calculate average marks
+        let average = total / students.length;
+        console.log("Average Marks:");
+        console.log(average);
+
+    </script>
+
+</body>
+</html>
+

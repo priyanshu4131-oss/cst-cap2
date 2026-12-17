@@ -1,0 +1,27 @@
+
+* {
+    color: darkgrey;
+}
+
+
+h1, p {
+    background-color: lightgrey;
+}
+
+
+p {
+    color: darkgreen;
+}
+
+.event-section {
+    background-color: lightyellow;
+}
+
+#main-heading {
+    background-color: lightblue;
+}
+
+
+span {
+    color: red;
+}
